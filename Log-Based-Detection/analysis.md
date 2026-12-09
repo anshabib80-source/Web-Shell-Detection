@@ -8,8 +8,6 @@ The evidence is four terminal screenshots taken on the lab host (`ubuntu@tryhack
 
 This is not the same log as the one in `Investigation/`. That log lives at `/var/log/apache2/access.log` on a WordPress host and is dated `17/Jul/2025`. This one is on the desktop of a different host, is dated `20/Aug/2025`, and the application serves `/login.php` and `/account/`. The two folders therefore document two separate exercises, and the findings below belong only to this log.
 
-Note: the `README.md` in this folder is an empty file (1 byte), so the folder carries no written context of its own.
-
 ---
 
 ## 1. Reading the log
