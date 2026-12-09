@@ -64,7 +64,7 @@ The analysis included:
 * HTTP response code analysis
 * Investigation of HTTP `302` responses
 
-📁 **[Network Traffic Analysis](./File-System-Analysis/)**
+📁 **[Network Traffic Analysis](./Network-Traffic-Analysis/)**
 
 ---
 

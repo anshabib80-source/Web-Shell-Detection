@@ -136,4 +136,4 @@ Those gaps are what a follow-up would have to close: the file itself, the web se
 
 The Apache access log alone was enough to reconstruct the intrusion: enumeration, a discovered upload form, an upload, and command execution. The three filters used here (404, 200, POST) each answer a different question, and the value comes from reading them together rather than in isolation.
 
-The network evidence in `File-System-Analysis/` and the log evidence in `Log-Based-Detection/` document separate captures, so they do not corroborate this chain. They are kept as parallel exercises.
+The network evidence in `Network-Traffic-Analysis/` and the log evidence in `Log-Based-Detection/` document separate captures, so they do not corroborate this chain. They are kept as parallel exercises.

@@ -62,7 +62,7 @@ Then `POST /login.php` follows, several of them returning `200 457`, one returni
 
 The repeated identical GETs are the request that fetches the login form before each attempt. The POSTs are the attempts themselves. The single `302` is the one attempt that worked: the log moves on to `/account/` immediately after it, which is the page a successful login redirects to.
 
-The `457` byte response matches the failed login page captured on the wire in `File-System-Analysis/` (`<p style='color:red;'>Invalid username or password</p>`), which is consistent with the same exercise being recorded in both places.
+The `457` byte response matches the failed login page captured on the wire in `Network-Traffic-Analysis/` (`<p style='color:red;'>Invalid username or password</p>`), which is consistent with the same exercise being recorded in both places.
 
 ---
 
@@ -107,7 +107,7 @@ The value of the log here is the sequence. Read alone, any one line is unremarka
 ## 6. What this log does not show
 
 * It has no request bodies, so the usernames and passwords used in stage two are not visible here.
-* It records the `302` but not the session that followed, so the log alone does not show what was done after the successful login. The packet capture in `File-System-Analysis/` shows the next request.
+* It records the `302` but not the session that followed, so the log alone does not show what was done after the successful login. The packet capture in `Network-Traffic-Analysis/` shows the next request.
 * It does not show whether the injection returned data. The `200 289` response size is the only hint, and the response body itself is in the packet capture, not here.
 
 ---
@@ -116,4 +116,4 @@ The value of the log here is the sequence. Read alone, any one line is unremarka
 
 The access log gave a complete, ordered account of the attack without any packet capture: discovery, authentication attempts, then injection. The CyberChef step was needed because the payload was encoded in the URL, and reading it in encoded form hides what it is.
 
-This phase is the log side of the investigation. `File-System-Analysis/` holds the same exercise seen on the wire, and `Investigation/` holds a separate WordPress log exercise.
+This phase is the log side of the investigation. `Network-Traffic-Analysis/` holds the same exercise seen on the wire, and `Investigation/` holds a separate WordPress log exercise.

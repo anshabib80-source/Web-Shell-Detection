@@ -22,4 +22,4 @@ Evidence for a review of a web application access log dated `20/Aug/2025`, read 
 
 ## Scope
 
-This folder covers one exercise. The WordPress log dated `17/Jul/2025` in [`../Investigation/`](../Investigation/) is a separate one, and [`../File-System-Analysis/`](../File-System-Analysis/) holds the packet capture for the traffic this log records.
+This folder covers one exercise. The WordPress log dated `17/Jul/2025` in [`../Investigation/`](../Investigation/) is a separate one, and [`../Network-Traffic-Analysis/`](../Network-Traffic-Analysis/) holds the packet capture for the traffic this log records.

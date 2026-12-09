@@ -9,7 +9,7 @@ The folder holds seven screenshots, and they come from two different captures:
 * `traffic.pcap`, six screenshots, recorded `2025-08-20` between `192.168.1.10` and `192.168.1.9` on port 80. This is the same exercise whose access log is analysed in `Log-Based-Detection/`.
 * `packets-2020-06-03T22_47_41.080415Z.pcap`, one screenshot (`tcpstreameq0.png`), recorded `2020-06-03`. It is unrelated to the traffic above and is described separately in section 7.
 
-A note on naming: despite the folder name, the repository contains no file-system artifacts for this exercise. There is no directory listing, no file hash and no `find` or `ls` output anywhere in the repo. What this folder holds is network evidence.
+A note on scope: the repository contains no file-system artifacts for this exercise. There is no directory listing, no file hash and no `find` or `ls` output anywhere in the repo. What this folder holds is network evidence.
 
 ---
 
